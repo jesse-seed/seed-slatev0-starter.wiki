@@ -31,3 +31,13 @@ div {
   margin:  0 spacing(tight) spacing(extra-tight); // 0 10px 5px 10px
 }
 ```
+
+## Color
+Accepts a color value as its first argument and opacity as its second.
+```scss
+$myColor: #000;
+div {  
+  background-color: color($mycolor, 0.6); // => rgba(0,0,0,0.6)
+}
+
+```
