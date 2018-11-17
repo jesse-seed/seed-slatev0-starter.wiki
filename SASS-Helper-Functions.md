@@ -55,3 +55,36 @@ div {
 }
 
 ```
+
+## Typography
+The font-size function uses the **$font-size-data** map (found in variables.scss.liquid). 
+Here you will modify the pixel values based on your need - use the rem function
+
+It accepts the following arguments as values:
+* xs
+* small
+* normal
+* large
+* xl
+* xxl
+* base
+* h1
+* h2
+* h3
+* h4
+* h5
+* h6
+* mobile-input
+
+```scss
+
+// Assuming h1 is set to rem(48px);
+h1 {
+  font-size: font-size(h1); // => 3rem
+}
+
+// Assuming small is set to rem(14px);
+p {
+  font-size: font-size(small); // => 0.875rem
+}
+```
