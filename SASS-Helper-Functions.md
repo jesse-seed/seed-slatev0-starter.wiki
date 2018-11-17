@@ -57,6 +57,8 @@ div {
 ```
 
 ## Typography
+**font-size()**
+
 The font-size function uses the **$font-size-data** map (found in variables.scss.liquid). 
 Here you will modify the pixel values based on your need - use the rem function
 
@@ -87,4 +89,30 @@ h1 {
 p {
   font-size: font-size(small); // => 0.875rem
 }
+```
+
+**font-weight()**
+The font-size function uses the **$font-weight-data** map (found in variables.scss.liquid). 
+It accepts the following arguments as values:
+* thin
+* extra-light
+* light
+* normal
+* medium
+* bold
+* semi-bold
+* extra-bold
+* black
+
+*_There is no base value so an argument must be passed_
+
+```scss
+h1 {
+  font-weight: font-weight(black); // => 900
+}
+
+span {
+  font-weight: font-weight(thin); // => 100
+}
+
 ```
