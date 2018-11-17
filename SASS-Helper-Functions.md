@@ -2,6 +2,20 @@
 
 Functions can be found under src/styles/utilities/
 
+## REM & EM
+Both functions accept pixel values as arguments.
+```scss
+div {
+  margin-bottom: rem(10px); // => 0.625rem
+}
+
+p {
+  font-size: em(15px); // => 0.9375em
+}
+
+```
+
+
 ## Spacing
 The spacing function uses the **$spacing-data** map (found in variables.scss.liquid). 
 
