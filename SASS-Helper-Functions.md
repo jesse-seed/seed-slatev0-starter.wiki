@@ -105,7 +105,7 @@ It accepts the following arguments as values:
 * extra-bold
 * black
 
-*_There is no base value so an argument must be passed_
+_*Default is normal_
 
 ```scss
 h1 {
@@ -116,4 +116,35 @@ span {
   font-weight: font-weight(thin); // => 100
 }
 
+```
+
+**font-family()**
+
+The font-family function uses the **$font-family-data** map (found in variables.scss.liquid). 
+Defaults to _body_ and additional key/value pairs can be added to the map.
+
+```scss
+/**
+ * Example with @font-face
+ */
+
+ $font-family-data: (
+  'body' AvenirNext,
+  'header' AvenirNext
+);
+
+// AvenirNext Font Family
+@font-face {
+  font-family: 'AvenirNext';
+  src: url('AvenirNext-Regular.ttf') format('truetype');
+  font-weight: font-weight(normal);
+}
+
+body {
+  font-family: font-family(body); // => AvenirNext, Arial, sans-serif;
+}
+
+h1 {
+  font-family: font-family(header) // => AvenirNext, Arial, sans-serif;
+}
 ```
