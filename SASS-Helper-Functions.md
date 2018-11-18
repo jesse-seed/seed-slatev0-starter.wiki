@@ -28,7 +28,7 @@ It accepts the following arguments as values:
 * extra-loose
 * super-loose
 
-The resulting pixel values result as multiples of whatever **$spacing-unit** is set to.
+The computed pixel values result as multiples of whatever **$spacing-unit** is set to.
 
 ```scss
 /***
@@ -92,6 +92,7 @@ p {
 ```
 
 **font-weight()**
+
 The font-size function uses the **$font-weight-data** map (found in variables.scss.liquid). 
 It accepts the following arguments as values:
 * thin
