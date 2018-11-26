@@ -10,6 +10,7 @@
 3. [SASS Helper Mixins](https://github.com/jesse-seed/seed-slatev0-starter/wiki/SASS-&-Grid-System#3-sass-helper-mixins)
 4. [CSS Breakpoints](https://github.com/jesse-seed/seed-slatev0-starter/wiki/SASS-&-Grid-System#4-breakpoints)
 5. [Grid System](https://github.com/jesse-seed/seed-slatev0-starter/wiki/SASS-&-Grid-System#4-breakpoints)
+6. [CSS Helper Classes](https://github.com/jesse-seed/seed-slatev0-starter/wiki/SASS-&-Grid-System#6-css-helper-classes)
 
 [Image Optimization](https://github.com/jesse-seed/seed-slatev0-starter/wiki/Image-Optimization)
 
