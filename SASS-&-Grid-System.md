@@ -1,12 +1,13 @@
 # 1. SASS Variables
-Sass variables can be found here:
+SASS variables can be found here:
 ```
 project   
 │
 └───src
 │   │
 │   └───styles
-│       │   variables.scss.liquid
+│       │   
+│       └───variables.scss.liquid
 ```
 
 ### Overview
@@ -66,7 +67,16 @@ $spacing-section: rem(100px);
 ```
 
 # 2. SASS Helper Functions
-Functions can be found under src/styles/utilities/
+SASS Helper functions can be found here:
+```
+project   
+│
+└───src
+│   │
+│   └───styles
+│       │   
+│       └─── tools
+```
 
 ### REM & EM
 Both functions accept pixel values as arguments.
@@ -215,13 +225,47 @@ h1 {
 ```
 
 # 3. SASS Helper Mixins
+SASS Helper Mixins can be found here:
+```
+project   
+│
+└───src
+│   │
+│   └───styles
+│       │   
+│       └───mixins.scss
+```
+Several mixins were pre-built in the base Slate theme, but additional helpers were added for development. Here are few that might prove to be most useful:
+* clearfix()
+* prefix() - Cross-broswer prefixing
+* display-flexbox() - Other flexbox mixins are available
+* transform()
+* transition()
+* box-shadow()
+* media-query()
 
 # 4. Breakpoints
-Theme grid now has 4 breakpoints and uses _em_ instead of _px_ values for media-queries. 
-* 480px
-* 768px
-* 1024px
-* 1280px
+The theme grid system now has 4 breakpoints and uses _em_ instead of _px_ values for media-queries. 
+* small: 480px
+* medium: 768px
+* large: 1024px
+* widescreen: 1280px
+
+There are 12 available media-queries for usage:
+```scss
+$xs: 'xs';                        // 0 ~ 479
+$small-up: 'small-up';            // 480 ~ ...
+$small: 'small';                  // 480 ~ 767
+$small-down: 'small-down';        // 0 ~ 767
+$medium-up: 'medium-up';          // 768 ~ ...
+$medium: 'medium';                // 768 ~ 1024
+$medium-down: 'medium-down';      // 0 ~ 1023
+$large-up: 'large-up';            // 1024 ~ ...
+$large: 'large';                  // 1024 ~ 1279
+$large-down: 'large-down';        // 0 ~ 1279
+$medium-large: 'medium-large';    // 768 ~ 1279
+$widescreen: 'widescreen';        // 1280 ~ ...
+```
 
 ```scss
 // Examples
