@@ -287,3 +287,32 @@ span {
 }
 ```
 # 5. Grid System
+The grid system is similar to Debut's grid system with a few slight modifications in terms of breakpoints.
+Grid columns are available in:
+* Whole
+* Halves
+* Thirds
+* Quarters
+* Fifths
+* Sixths
+* Eights
+* Tenths
+* Twelfths
+
+```html
+<!-- Example -->
+<div class="grid">
+  <div class="grid__item small-down--one-whole medium-up--one-third">
+    <p>Width will be 100% at 0 ~ 767px - Width will be at 33% at 768px ~ ...</p>
+  </div>
+  <div class="grid__item small-down--one-half medium-up--one-third">
+    <p>Width will be 50% at 0 ~ 767px - Width will be at 33% at 768px ~ ...</p>
+  </div>
+  <div class="grid__item small-down--one-half medium-up--one-third">
+    <p>Width will be 50% at 0 ~ 767px - Width will be at 33% at 768px ~ ...</p>
+  </div>
+  <div class="grid__item small-down--one-whole medium-up--hide">
+    <p>Width will be 100% at 0 ~ 767px - will be hidden at 768px ~ ...</p>
+  </div>
+</div>
+```
