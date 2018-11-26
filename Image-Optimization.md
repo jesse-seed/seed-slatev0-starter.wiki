@@ -30,11 +30,11 @@ This snippet is meant to be used as HTML attributes. It accepts the following li
 * img_classes - Additional CSS classes for image - **Optional**
 
 ```liquid
-<!-- exmpale usage -->
+<!-- example usage -->
 {%- assign image = section.settings.image -%}
 {% capture hero_classes %}hero hero--background{% endcapture %}
 
-<div {%- include 'lazy-background-image', image: image, img_classes: hero_classes -%}{% endif %}>
+<div {%- include 'lazy-background-image', image: image, img_classes: hero_classes -%}>
 </div>
 
 ```
