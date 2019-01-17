@@ -15,3 +15,5 @@
 [Image Optimization](https://github.com/jesse-seed/seed-slatev0-starter/wiki/Image-Optimization)
 
 [Modules](https://github.com/jesse-seed/seed-slatev0-starter/wiki/Modules)
+
+[AjaxCart](https://github.com/jesse-seed/seed-slatev0-starter/wiki/AjaxCart)
